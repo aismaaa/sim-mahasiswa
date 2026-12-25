@@ -1,0 +1,5 @@
+[2026-12-25 20:16:16][INFO] Sistem berhasil dinyalakan (startup).
+[2026-12-25 20:16:16][INFO] User 'Aisma' berhasil login ke dashboard.
+[2026-12-25 20:16:16][ERROR] Gagal terhubung ke database utama (timeout).
+[2026-12-25 20:16:16][WARNING] Melakukan backup data otomatis ke cloud.
+[2026-12-25 20:16:16][INFO] User 'Aisma' logout dari sistem.

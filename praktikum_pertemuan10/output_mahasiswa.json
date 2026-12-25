@@ -1,0 +1,32 @@
+[
+    {
+        "NIM": "22001",
+        "Nama": "Andi Pratama",
+        "Prodi": "Sistem Informasi",
+        "IPK": "3.75"
+    },
+    {
+        "NIM": "22002",
+        "Nama": "Budi Santoso",
+        "Prodi": "Teknik Informatika",
+        "IPK": "3.42"
+    },
+    {
+        "NIM": "22003",
+        "Nama": "Citra Dewi",
+        "Prodi": "Sistem Informasi",
+        "IPK": "3.88"
+    },
+    {
+        "NIM": "22004",
+        "Nama": "Doni Saputra",
+        "Prodi": "Teknik Informatika",
+        "IPK": "3.10"
+    },
+    {
+        "NIM": "22005",
+        "Nama": "Eka Putri",
+        "Prodi": "Sistem Informasi",
+        "IPK": "3.95"
+    }
+]

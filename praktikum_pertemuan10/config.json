@@ -1,0 +1,16 @@
+{
+  "app_name": "Sistem Informasi Akademik",
+  "version": "1.0.0",
+  "debug_mode": false,
+  "database": {
+    "host": "localhost",
+    "port": 5433,
+    "user": "admin"
+  },
+  "features": [
+    "login",
+    "input_nilai",
+    "cetak_khs"
+  ],
+  "last_updated": "2026-12-25"
+}
